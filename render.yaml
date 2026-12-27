@@ -1,0 +1,27 @@
+# Deploy gratuito no Render (plano free). A disponibilidade e os limites
+# do plano gratuito podem mudar; confira as condições atuais do provedor.
+# Atenção: no plano free o disco é efêmero — o banco JSON pode ser apagado
+# em reinícios. Para uso sério, migre para um banco hospedado.
+services:
+  - type: web
+    name: plataforma-agentes-personalizados
+    runtime: node
+    plan: free
+    buildCommand: echo "sem dependencias para instalar"
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_BASE_URL
+        sync: false
+      - key: AI_MODEL
+        sync: false
+      - key: AI_BACKUP_API_KEY
+        sync: false
+      - key: AI_BACKUP_BASE_URL
+        sync: false
+      - key: AI_BACKUP_MODEL
+        sync: false

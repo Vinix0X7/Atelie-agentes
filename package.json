@@ -1,0 +1,12 @@
+{
+  "name": "plataforma-agentes-personalizados",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plataforma de personagens/agentes de chat personalizados: agentes de IA, carros autônomos e robótica.",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
